@@ -1,0 +1,12 @@
+Mundial 2026 Porra v4 - Android PWA
+
+1. Sube esta carpeta completa a Netlify.
+2. Abre la URL desde Chrome en Android.
+3. Pulsa el menu de Chrome y elige Instalar aplicacion o Anadir a pantalla de inicio.
+
+Novedades v4:
+- Marcador manual de cada persona por partido.
+- Marcador real editable despues del partido.
+- Clasificacion automatica de todos los grupos.
+- Promedio de goles a favor y en contra por partido.
+- Datos guardados localmente en el dispositivo.

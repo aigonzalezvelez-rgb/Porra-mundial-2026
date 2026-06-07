@@ -1,0 +1,33 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="96" fill="#0a1628"/>
+  <!-- Hex pattern -->
+  <defs>
+    <linearGradient id="cupGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="baseGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <!-- Cup body -->
+  <path d="M156 96 L356 96 Q372 96 372 112 L340 276 Q332 308 256 316 Q180 308 172 276 L140 112 Q140 96 156 96 Z" fill="url(#cupGrad)"/>
+  <!-- Left handle -->
+  <path d="M164 136 Q96 136 96 204 Q96 268 164 268" fill="none" stroke="#fbbf24" stroke-width="28" stroke-linecap="round"/>
+  <!-- Right handle -->
+  <path d="M348 136 Q416 136 416 204 Q416 268 348 268" fill="none" stroke="#fbbf24" stroke-width="28" stroke-linecap="round"/>
+  <!-- Shine on cup -->
+  <path d="M200 110 Q210 190 204 270" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M220 106 Q226 160 222 220" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="8" stroke-linecap="round"/>
+  <!-- Stem -->
+  <rect x="224" y="316" width="64" height="88" rx="8" fill="url(#baseGrad)"/>
+  <!-- Stem neck detail -->
+  <rect x="208" y="340" width="96" height="16" rx="6" fill="#f59e0b"/>
+  <!-- Base plate -->
+  <rect x="160" y="404" width="192" height="36" rx="12" fill="url(#cupGrad)"/>
+  <!-- Base bottom -->
+  <rect x="140" y="432" width="232" height="28" rx="10" fill="#b45309"/>
+  <!-- Stars at top of cup -->
+  <text x="256" y="210" text-anchor="middle" font-size="52" fill="rgba(255,255,255,0.3)">★</text>
+</svg>
