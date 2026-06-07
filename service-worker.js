@@ -1,8 +1,8 @@
-const CACHE='mundial-2026-porra-v6';
+const CACHE='mundial-2026-porra-v7';
 const MUST_CACHE=['./','./index.html','./manifest.webmanifest'];
 const TRY_CACHE=['./icon-trophy.svg','./icon-192.png','./icon-512.png'];
 
-self.addEventListener('install', e=>{
+self.addEventListener('install',e=>{
   e.waitUntil(
     caches.open(CACHE).then(async c=>{
       await c.addAll(MUST_CACHE);
@@ -14,7 +14,7 @@ self.addEventListener('install', e=>{
   self.skipWaiting();
 });
 
-self.addEventListener('activate', e=>{
+self.addEventListener('activate',e=>{
   e.waitUntil(
     caches.keys().then(keys=>
       Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))
@@ -23,10 +23,10 @@ self.addEventListener('activate', e=>{
   self.clients.claim();
 });
 
-self.addEventListener('fetch', e=>{
+self.addEventListener('fetch',e=>{
   e.respondWith(
     caches.match(e.request).then(r=>
-      r || fetch(e.request).then(resp=>{
+      r||fetch(e.request).then(resp=>{
         const copy=resp.clone();
         caches.open(CACHE).then(c=>c.put(e.request,copy));
         return resp;

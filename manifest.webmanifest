@@ -2,10 +2,9 @@
   "name": "Porra Mundial 2026",
   "short_name": "Porra 2026",
   "description": "Porra del Mundial FIFA 2026 — predicciones IA, clasificación multi-jugador, calendario en hora de España.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/Porra-mundial-2026/",
+  "scope": "/Porra-mundial-2026/",
   "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#0a1628",
   "theme_color": "#0a1628",
   "icons": [
@@ -19,13 +18,13 @@
       "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "icon-trophy.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
